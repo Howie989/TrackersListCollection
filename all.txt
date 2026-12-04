@@ -72,7 +72,7 @@ https://t1.hloli.org:443/announce
 
 https://tr.abiir.top:443/announce
 
-https://tr.burnabyhighstar.com:443/announce
+https://tr.abir.ga:443/announce
 
 https://tr.nyacat.pw:443/announce
 
@@ -214,6 +214,8 @@ udp://tracker.farted.net:6969/announce
 
 udp://tracker.filemail.com:6969/announce
 
+udp://tracker.flatuslifir.is:6969/announce
+
 udp://tracker.fnix.net:6969/announce
 
 udp://tracker.gmi.gd:6969/announce
@@ -244,6 +246,8 @@ udp://tracker.skynetcloud.site:6969/announce
 
 udp://tracker.skyts.net:6969/announce
 
+udp://tracker.startwork.cv:1337/announce
+
 udp://tracker.t-rb.org:6969/announce
 
 udp://tracker.theoks.net:6969/announce
@@ -271,6 +275,8 @@ udp://tracker3.itzmx.com:6961/announce
 udp://tracker4.itzmx.com:2710/announce
 
 udp://v2.iperson.xyz:6969/announce
+
+udp://whybother.torrentonline.cc:42069/announce
 
 wss://tracker.openwebtorrent.com:443/announce
 
