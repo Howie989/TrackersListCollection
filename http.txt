@@ -8,8 +8,6 @@ http://207.241.231.226:6969/announce
 
 http://bt1.archive.org:6969/announce
 
-http://bt2.archive.org:6969/announce
-
 http://nyaa.tracker.wf:7777/announce
 
 http://open.tracker.cl:1337/announce
@@ -105,8 +103,6 @@ https://tracker.qingwapt.org:443/announce
 https://tracker.vectahosting.eu:443/announce
 
 https://tracker.yume-hatsuyuki.moe:443/announce
-
-https://tracker.zhuqiy.com:443/announce
 
 https://tracker1.520.jp:443/announce
 
