@@ -42,6 +42,8 @@ udp://open.stealth.si:80/announce
 
 udp://open.tracker.cl:1337/announce
 
+udp://open.tracker.ink:6969/announce
+
 udp://opentor.org:2710/announce
 
 udp://opentracker.lain.moscow:6969/announce
@@ -68,15 +70,11 @@ udp://t1.torrentstream.org:2710/announce
 
 udp://t2.itrus.su:1212/announce
 
-udp://torrent.tracker.durukanbal.com:6969/announce
-
-udp://tr3.ysagin.top:2715/announce
+udp://tr.btube3.com:2010/announce
 
 udp://tr4ck3r.duckdns.org:6969/announce
 
 udp://tracker-udp.gbitt.info:80/announce
-
-udp://tracker.23794.top:6969/announce
 
 udp://tracker.bittor.pw:1337/announce
 
