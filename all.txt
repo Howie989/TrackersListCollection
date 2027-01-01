@@ -10,6 +10,8 @@ http://bt1.archive.org:6969/announce
 
 http://bt2.archive.org:6969/announce
 
+http://freepbx-saltocasa.ddns.net:19000/announce
+
 http://nyaa.tracker.wf:7777/announce
 
 http://open.tracker.cl:1337/announce
@@ -24,15 +26,11 @@ http://t.overflow.biz:6969/announce
 
 http://torrentsmd.com:8080/announce
 
-http://tr.highstar.shop:80/announce
-
 http://tr.nyacat.pw:80/announce
 
 http://tracker.23794.top:6969/announce
 
 http://tracker.2550505.my:80/announce
-
-http://tracker.bittor.pw:1337/announce
 
 http://tracker.dler.com:6969/announce
 
@@ -59,8 +57,6 @@ http://tracker1.itzmx.com:8080/announce
 http://tracker2.dler.org:80/announce
 
 http://tracker2.itzmx.com:6961/announce
-
-http://www.all4nothin.net:80/announce.php
 
 http://www.wareztorrent.com:80/announce
 
@@ -89,6 +85,8 @@ https://track3r.site:443/announce
 https://tracker.7471.top:443/announce
 
 https://tracker.aburaya.live:443/announce
+
+https://tracker.augrains.com:443/announce
 
 https://tracker.enitin.xyz:443/announce
 
@@ -124,13 +122,13 @@ udp://[2a04:ac00:1:3dd8::1:2710]:2710/announce
 
 udp://admin.52ywp.com:6969/announce
 
+udp://announce.augrains.com:6969/announce
+
 udp://archive.torrentonline.cc:42069/announce
 
 udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 
 udp://discover.curiousfacts.blog:6969/announce
-
-udp://edgev.duckdns.org:6969/announce
 
 udp://evan.im:6969/announce
 
@@ -190,6 +188,8 @@ udp://tr4ck3r.duckdns.org:6969/announce
 
 udp://tracker-udp.gbitt.info:80/announce
 
+udp://tracker.23794.top:6969/announce
+
 udp://tracker.2550505.my:6969/announce
 
 udp://tracker.bittor.pw:1337/announce
@@ -221,6 +221,8 @@ udp://tracker.filemail.com:6969/announce
 udp://tracker.gmi.gd:6969/announce
 
 udp://tracker.ilibr.org:6969/announce
+
+udp://tracker.iperson.xyz:6969/announce
 
 udp://tracker.ixuexi.click:6969/announce
 
@@ -277,6 +279,8 @@ udp://tracker2.itzmx.com:6961/announce
 udp://tracker3.itzmx.com:6961/announce
 
 udp://tracker4.itzmx.com:2710/announce
+
+udp://utracker.pbh-btn.com:6969/announce
 
 udp://whybother.torrentonline.cc:42069/announce
 
